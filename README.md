@@ -95,12 +95,6 @@ Users can find nearby chargers, start/stop charging sessions, manage their walle
 
 ---
 
-## Guide for AWS Lambda setup
-
-setup git file : https://github.com/dhruvsaini0001/AWS_LAMBDA.git
-
-
-Blog:  https://druvionai.blogspot.com/2025/11/aws-lambda-setup-guide-with-api-gateway.html
 ## Conversation Flow
 
 ```
